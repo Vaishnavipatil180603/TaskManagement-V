@@ -26,7 +26,7 @@ pipeline {
         stage('Docker Build') {
             steps {
                 echo 'Building Docker image with Tomcat...'
-                sh 'docker build -t taskmanagementsite:latest .'
+                sh 'docker build -t taskmanagement:latest .'
             }
         }
 
