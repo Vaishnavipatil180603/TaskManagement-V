@@ -37,7 +37,7 @@ pipeline {
                 sh 'docker stop taskapp || true'
                 sh 'docker rm taskapp || true'
 
-                sh 'docker run -d --name taskapp --restart unless-stopped -p 8081:8080 taskmanagementsite:latest'
+                sh 'docker run -d --name taskapp --restart unless-stopped -p 8081:8080 taskmanagement:latest'
             }
         }
     }
